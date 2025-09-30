@@ -1,0 +1,147 @@
+<div class="right-side-container">
+  <div class="call-info">
+    <div class="about-call">
+      <div class="info">
+        <img src="assets/images/Frame1321322292.png" />
+        <p class="calling">{{ "outgoing_call" | translate }}</p>
+        <span class="date">
+          <span class="date">15 - اكتوبر - {{ callInfo.time }}</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="informations">
+      <div class="details">
+        <div class="dtl">
+          <p class="label mb-0">{{ "phone_number" | translate }}</p>
+          <p class="num">{{ callInfo.phoneNumber }}</p>
+        </div>
+        <div class="dtl-2">
+          <p class="label mb-0">{{ "called_person" | translate }}</p>
+          <div class="avatar-row">
+            <img
+              class="avatar"
+              src="assets/images/userImage.png"
+              alt="{{ 'employee' | translate }}"
+            />
+            <p class="txt">{{ callInfo.customerName }}</p>
+          </div>
+        </div>
+        <div class="dtl">
+          <p class="label mb-0">{{ "call_duration" | translate }}</p>
+          <p class="num">{{ callInfo.callDuration }}</p>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="dtl">
+          <p class="label mb-0">{{ "department" | translate }}</p>
+          <p class="txt">{{ callInfo.department }}</p>
+        </div>
+        <div class="dtl-2">
+          <p class="label mb-0">{{ "employee" | translate }}</p>
+          <div class="avatar-row">
+            <img
+              class="avatar"
+              src="assets/images/userImage.png"
+              alt="{{ 'employee' | translate }}"
+            />
+            <p class="txt">{{ callInfo.employeeName }}</p>
+          </div>
+        </div>
+        <div class="dtl"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="notes-container">
+    <div class="tabs">
+      <ul class="nav nav-tabs">
+        <li class="nav-item">
+          <a class="nav-link active" data-bs-toggle="tab" href="#">
+            {{ "call_summary" | translate }}
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-bs-toggle="tab" href="#">
+            {{ "call_text" | translate }}
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-bs-toggle="tab" href="#">
+            {{ "call_path" | translate }}
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="notes">
+      <div>
+        <p class="mb-0 note-txt">{{ "notes" | translate }}</p>
+        <div class="notes-content">
+          <p>{{ notes }}</p>
+        </div>
+      </div>
+      <div>
+        <p class="tag-txt mb-0">{{ "tags" | translate }}</p>
+        <div class="tags-container">
+          <ng-container *ngFor="let tag of tags">
+            <span
+              class="tag"
+              [ngClass]="{
+                blue: tag === 'خدمة العملاء',
+                yellow: tag === 'صفقات'
+              }"
+            >
+              {{ tag }}
+            </span>
+          </ng-container>
+          <i class="btn-add fa-regular fa-square-plus"></i>
+        </div>
+      </div>
+    </div>
+    <div class="summary-container">
+      <div class="summary-content">
+        <div class="star-row">
+          <img src="assets/images/fi_16921758.png" alt="star" />
+          <span class="star-text">{{ "quick_summary" | translate }}</span>
+        </div>
+        <div class="text-block">
+          <div class="paragraph mb-4">{{ pOne }}</div>
+          <div class="paragraph">{{ pTwo }}</div>
+        </div>
+        <div class="calling-resone mt-2">
+          <div class="resone d-flex">
+            <p class="mb-0 resone-txt">{{ "call_reason" | translate }}</p>
+            <p class="des">مشكلة مع العميل</p>
+          </div>
+          <div class="resone d-flex">
+            <p class="mb-0 resone-txt">{{ "employee_action" | translate }}</p>
+            <p class="des">
+              استمع الموظف بكل صبر لمشكلة العميل وقام بحلها استمع الموظف بكل صبر
+              لمشكلة العميل وقام بحلها استمع الموظف بكل صبر لمشكلة العميل وقام
+              بحلها
+            </p>
+          </div>
+          <div></div>
+        </div>
+        <div class="calling-resone mt-2">
+          <div class="resone d-flex">
+            <p class="mb-0 resone-txt">
+              {{ "required_activities" | translate }}
+            </p>
+            <p class="des">
+              يجب على الموظف متابعة الشحنة الخاصة بالعميل قبل الأسبوع القادم
+            </p>
+          </div>
+          <div class="resone d-flex">
+            <p class="mb-0 resone-txt">
+              {{ "logical_solution" | translate }}
+            </p>
+            <p class="des">تم جدولة مكالمة مع العميل للتأكيد على حل المشكلة</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

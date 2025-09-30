@@ -1,1 +1,47 @@
-/* You can add global styles to this file, and also import other style files */
+@font-face {
+    font-family:'Neo Sans Arabic';
+    src: url(/fonts/Neo_Sans_Medium.ttf) format('truetype');
+    font-weight: 500; 
+    font-style: normal;
+}
+@font-face {
+    font-family:'Neo Sans';
+    src: url(/fonts/NeoSansArabicBold.ttf) format('truetype');
+    font-weight: 700; 
+    font-style: normal;
+}
+@font-face {
+    font-family:'Neo Sans';
+    src: url(/fonts/NeoSansArabicRegular.ttf) format('truetype');
+    font-weight: 400; 
+    font-style: normal;
+}
+
+
+body{
+    background-color: #E4E4E4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.poppins-font {
+  font-family: "Poppins", sans-serif;
+}
+
+.home-dialog .p-dialog-content {
+  display: flex;
+  flex-direction: column;
+  padding: 0;         
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.home-dialog .p-dialog-header {
+  padding: 0.5rem 1rem;
+}
+
+.home-dialog .p-dialog-footer {
+  padding: 0.5rem 1rem;
+}

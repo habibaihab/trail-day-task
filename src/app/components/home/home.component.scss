@@ -1,0 +1,18 @@
+.home-container{
+height: 100%;
+    flex-direction: column;
+    width: 1040px;
+}
+
+.content-container {
+  flex: 1;                
+  overflow-y: auto;       
+  scrollbar-width: none; 
+  -ms-overflow-style: none;  
+  justify-content: space-between;
+}
+
+
+.content-container::-webkit-scrollbar {
+  display: none; 
+}

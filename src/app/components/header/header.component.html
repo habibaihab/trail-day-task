@@ -1,0 +1,16 @@
+<div class="container-fluid header-section d-flex justify-content-between align-items-center">
+  <div class="call-num">
+    <div class="call-icon">
+      <img src="assets/images/phone-flip.png" />
+    </div>
+    <span class="call"> {{ 'call_number' | translate }} </span>
+    <span class="poppins-font">12345678</span>
+    <span class="copy-icon"><i class="fa-regular fa-copy"></i></span>
+  </div>
+
+  <div class="lang-switcher" (click)="toggleLang()">
+  <i class="fa-solid fa-globe"></i>
+  <span>{{ currentLang === 'ar' ? 'AR' : 'EN' }}</span>
+</div>
+<i class="fa-solid fa-square-xmark close" (click)="onCloseClick()"></i>
+</div>
