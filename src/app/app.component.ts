@@ -30,5 +30,6 @@ export class AppComponent {
   }
   closeDialog() {
     this.display = false;
+    console.log("close")
   }
 }

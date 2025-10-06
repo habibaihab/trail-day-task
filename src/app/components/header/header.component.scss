@@ -12,6 +12,8 @@
     justify-content: space-between;
     align-items: center;
     align-self: stretch;
+    max-width: 1040px;
+    width: 100%;
 }
 
 .call-num {
@@ -91,4 +93,156 @@
 .lang-switcher:hover {
   background-color: #007bff;
   color: #fff;
+}
+.header-section {
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid #E4E4E4;
+  background: #FFF;
+  margin-bottom: 0.7rem;
+  align-items: center;
+  padding: 10px 16px;
+  height: 42px;
+  display: flex;
+  justify-content: space-between;
+  align-self: stretch;
+  max-width: 1040px;
+  width: 100%;
+}
+
+.call-num {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+}
+
+.call-icon {
+  display: flex;
+  width: 22px;
+  height: 22px;
+  padding: 4px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  background: rgba(111, 200, 255, 0.10);
+}
+
+.call {
+  color: #1C1C28;
+  font-family: 'Neo Sans Arabic', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.close {
+  width: 20px;
+  height: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+  color: #6f6f74;
+}
+
+.close:hover {
+  background-color: red;
+  color: white;
+}
+
+.copy-icon:hover {
+  color: blue;
+}
+
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #f0f0f0;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.lang-switcher:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+@media (max-width: 1920px) {
+  .header-section {
+    max-width: 1040px;
+    height: 44px;
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 1440px) {
+  .header-section {
+    max-width: 920px;
+    height: 40px;
+    padding: 8px 14px;
+  }
+
+  .call {
+    font-size: 13px;
+  }
+
+  .call-icon {
+    width: 20px;
+    height: 20px;
+    padding: 3px;
+  }
+
+  .lang-switcher {
+    width: 40px;
+    height: 40px;
+    font-size: 13px;
+  }
+
+  .close {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 786px) {
+  .header-section {
+    width: 100%;
+    height: 36px;
+    padding: 6px 10px;
+  }
+
+  .call-num {
+    gap: 5px;
+  }
+
+  .call {
+    font-size: 12px;
+  }
+
+  .call-icon {
+    width: 18px;
+    height: 18px;
+    padding: 3px;
+  }
+
+  .lang-switcher {
+    width: 36px;
+    height: 36px;
+    font-size: 12px;
+  }
+
+  .close {
+    width: 16px;
+    height: 16px;
+    font-size: 11px;
+  }
 }

@@ -24,5 +24,6 @@ export class HeaderComponent {
 @Output() closeDialogEvent = new EventEmitter<void>();
   onCloseClick() {
     this.closeDialogEvent.emit();
+    console.log("test")
   }
 }

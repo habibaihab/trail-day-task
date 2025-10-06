@@ -4,10 +4,10 @@
           [modal]="true"
           [closable]="false"
           [dismissableMask]="false"
-          [style]="{'width':'1040px','height':'100vh'}"
+          [style]="{'width':'90vw', 'maxWidth':'1040px'}"
           [contentStyle]="{'padding':'0','overflow':'hidden'}"
-          [showHeader]="false">  
-
-  <app-home></app-home>
+          [showHeader]="false"
+          >  
+  <app-home (closeDialogEvent)="closeDialog()"></app-home>
 
 </p-dialog>

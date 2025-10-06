@@ -32,7 +32,7 @@ export class RightSideComponent {
       customerName: 'أشرف محمد رزق',
       customerImage: 'assets/images/user.png',
       department: 'خدمة العملاء',
-      employeeName: 'مروان حسن الكيلا',
+      employeeName: 'مروان حسن كيلانى',
       employeeImage: 'assets/images/user.png',
       callDuration: '00:01:07',
       holdTime: '00:00:00',
